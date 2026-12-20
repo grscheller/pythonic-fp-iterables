@@ -18,7 +18,7 @@ be used.
 
 ### PyPI Release v6.0.1 - 2026-12-20
 
-Removed `releases.rst` from the docs. Redundant with the PyPI release
+Removed releases.rst from the docs. Redundant with the PyPI release
 history and an ongoing maintenance burden. No API changes.
 
 ### PyPI release 6.0.0 - 2026-11-08
